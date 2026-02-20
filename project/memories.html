@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Our Memories</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-page="memories">
+  <div id="pixel-loader" class="loader-overlay" aria-hidden="true">
+    <div class="loader-box">
+      <div class="loader-heart"></div>
+      <p>LOADING MEMORIES...</p>
+    </div>
+  </div>
+
+  <div id="pixel-cursor" class="pixel-cursor" aria-hidden="true"></div>
+
+  <main class="page memories-page fade-page">
+    <section class="cartoon-scene" aria-hidden="true">
+      <span class="toon-sun"></span>
+      <span class="toon-cloud tcloud-1"></span>
+      <span class="toon-cloud tcloud-2"></span>
+      <span class="toon-cloud tcloud-3"></span>
+      <span class="toon-ground"></span>
+      <span class="toon-grass"></span>
+      <div class="toon-couple">
+        <span class="toon-character toon-boy"></span>
+        <span class="toon-heart"></span>
+        <span class="toon-character toon-girl"></span>
+      </div>
+    </section>
+
+    <section id="hearts-container" class="hearts-container" aria-hidden="true"></section>
+
+    <!-- Ganti src dengan file lagu kamu sendiri di folder assets/music -->
+    <audio id="bg-music" autoplay loop>
+      <source src="assets/music/salp.mp3" type="audio/mpeg" />
+    </audio>
+
+    <section class="memories-header pixel-entrance">
+      <h1>Kau adalah orang favoritku</h1>
+      <a href="index.html" class="pixel-btn small page-link">Kembali</a>
+    </section>
+
+    <section class="gallery" id="gallery">
+      <!-- Ganti foto-foto ini dengan foto kalian di assets/images -->
+      <figure class="polaroid reveal-photo">
+        <img src="assets/images/photo-1.jpeg" alt="Kenangan 1" />
+        <figcaption>1</figcaption>
+      </figure>
+      <figure class="polaroid reveal-photo">
+        <img src="assets/images/photo-2.jpeg" alt="Kenangan 2" />
+        <figcaption>2</figcaption>
+      </figure>
+      <figure class="polaroid reveal-photo">
+        <img src="assets/images/photo-3.jpeg" alt="Kenangan 3" />
+        <figcaption>3</figcaption>
+
+    </figure>
+      <figure class="polaroid reveal-photo">
+        <img src="assets/images/photo-4.jpeg" alt="Kenangan 4" />
+        <figcaption>4</figcaption>
+      </figure>
+       <figure class="polaroid reveal-photo">
+        <img src="assets/images/photo-5.jpeg" alt="Kenangan 5" />
+        <figcaption>5</figcaption>
+      </figure>
+       <figure class="polaroid reveal-photo">
+        <img src="assets/images/photo-6.jpeg" alt="Kenangan 6" />
+        <figcaption>6</figcaption>
+      </figure>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
